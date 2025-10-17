@@ -1,0 +1,70 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Build directories
+/target/
+/build/
+/out/
+/bin/
+
+# Gradle
+.gradle/
+/gradle-app.setting
+!gradle/wrapper/gradle-wrapper.jar
+/gradle-wrapper.jar
+
+# Maven
+/.mvn/
+/dependency-reduced-pom.xml
+/release.properties
+/buildNumber.properties
+/pom.xml.versionsBackup
+/pom.xml.next
+/pom.xml.tag
+
+# IDEs and editors
+/.idea/
+/*.iml
+*.iws
+/.vscode/
+/*.ipr
+.project
+.classpath
+.settings/
+/.recommenders/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+*~
+hs_err_pid*
+
+# Environment and secrets
+.env
+*.key
+*.pem
+
+# Generated files
+generated/
+*.class
+
+# Others
+coverage/
+coverage-reports/
